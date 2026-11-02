@@ -206,7 +206,7 @@ If the application requests a .NET runtime, install the **[.NET 10 Desktop Runti
 ## 📄 License & Intellectual Property
 
 Copyright © 2026 **INSIGHT Tools** / **Insight Research & Consulting**. All Rights Reserved.  
-Website: [https://insight-ye.com](https://insight-ye.com)
+Website: [https://software.insight-ye.com/](https://software.insight-ye.com/)
 
 Proprietary software. All rights reserved. Refer to the license terms provided with the actual release package; this repository does not publish the C# source code.
 
@@ -228,3 +228,11 @@ Have you tried **InsightAutoPower**? Please share an honest 1–5 star rating an
 **[⭐ Rate this app / قيّم البرنامج](https://github.com/alarifi/InsightAutoPower/issues/new?template=rate-your-experience.yml)**
 
 > GitHub sign-in is required. Reviews posted as Issues are public; do not share private information. The GitHub repository Star button is a separate way to show support, not a 1–5 rating.
+
+
+---
+
+### Official Insight Software Website & Support | الموقع الرسمي والدعم
+
+- **Software website | موقع البرامج:** https://software.insight-ye.com/
+- **Technical support | الدعم الفني:** [info@insight-ye.com](mailto:info@insight-ye.com)
