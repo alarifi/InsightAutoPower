@@ -29,7 +29,18 @@
 
 ---
 
-[Official product page · صفحة البرنامج الرسمية](https://software.insight-ye.com/software/insight-autopower)
+🌐 **[Official Product Page (English)](https://software.insight-ye.com/software/insight-autopower) · [صفحة البرنامج الرسمية (بالعربية)](https://software.insight-ye.com/ar/software/insight-autopower)**  
+💬 **[شارك تجربتك أو اقترح تحسيناً · Share feedback or suggest an improvement](https://github.com/alarifi/InsightAutoPower/discussions/2)**
+
+> **Insight AutoPower** is a free Windows power automation utility that combines a precision **Scheduled Shutdown Timer** with an **Awake Keep-Alive Mode** (sleep prevention during heavy renders and downloads) inside a sleek cyber-dark interface.  
+> **إنسايت أوتو باور** أداة مجانية ذكية لنظام Windows تجمع بين **مؤقت الجدولة الذكي لإيقاف التشغيل** ونمط **منع السكون (Keep-Awake)** لإبقاء الجهاز يقظاً أثناء التحميل والريندر، مع واجهة سايبر داكنة وتصغير هادئ في شريط المهام.
+
+### ⚡ Quick Downloads / روابط التحميل المباشرة (v1.0.0 — Always Free)
+| الخيار / Edition | الرابط المباشر / Direct Download | الحجم / Size | الاستخدام الموصى به / Best For |
+| :--- | :--- | :---: | :--- |
+| **المثبّت لويندوز (.exe)** | [⬇️ **تحميل المثبّت لويندوز (.exe)**](https://github.com/alarifi/InsightAutoPower/releases/download/v1.0.0/InsightAutoPower_Setup_v1.0.0.exe) | **4.5 MB** | التثبيت القياسي مع التكامل بنظام ويندوز وقائمة ابدأ |
+| **النسخة المحمولة (.zip)** | [📦 **تحميل النسخة المحمولة (.zip)**](https://github.com/alarifi/InsightAutoPower/releases/download/v1.0.0/InsightAutoPower_Portable_v1.0.0.zip) | **2.1 MB** | تشغيل مباشر فوراً دون تثبيت أو صلاحيات، ومثالي للفلاشات USB |
+| **سجل التغييرات** | [📋 **ملاحظات الإصدار (Release Notes)**](https://github.com/alarifi/InsightAutoPower/releases/tag/v1.0.0) | — | تفاصيل التحديثات والبصمات والتحسينات |
 
 ## ⚡ Overview
 
@@ -105,17 +116,16 @@ graph TD
 
 **Insight AutoPower v1.0.0 is available for Windows 10 and Windows 11 (64-bit).**
 
-### 📦 Installer Edition (EXE)
+### 📦 «تحميل المثبّت لويندوز (.exe)» — Installer Edition
+**[⬇️ تحميل المثبّت لويندوز (.exe) — v1.0.0 (4.5 MB)](https://github.com/alarifi/InsightAutoPower/releases/download/v1.0.0/InsightAutoPower_Setup_v1.0.0.exe)**
+- **متى تختار المثبّت؟** اختر المثبّت للتثبيت القياسي على جهازك الشخصي مع إنشاء اختصارات سطح المكتب، والتكامل مع قائمة ابدأ، ودعم التشغيل التلقائي مع بدء تشغيل ويندوز.
 
-**[⬇ Download Insight AutoPower v1.0.0 — Installer](https://github.com/alarifi/InsightAutoPower/releases/download/v1.0.0/InsightAutoPower_Setup_v1.0.0.exe)**
+### 💼 «تحميل النسخة المحمولة (.zip)» — Portable Edition
+**[📦 تحميل النسخة المحمولة (.zip) — v1.0.0 (2.1 MB)](https://github.com/alarifi/InsightAutoPower/releases/download/v1.0.0/InsightAutoPower_Portable_v1.0.0.zip)**
+- **متى تختار النسخة المحمولة؟** اختر النسخة المحمولة للتشغيل الفوري المباشر دون الحاجة لتثبيت برامج أو الحصول على صلاحيات مسؤول (Administrator)، أو لتشغيل الأداة مباشرة من فلاش ميموري (USB Drive).
 
-Run the installer and follow the on-screen instructions.
-
-### 💼 Portable Edition (ZIP)
-
-**[⬇ Download Insight AutoPower v1.0.0 — Portable](https://github.com/alarifi/InsightAutoPower/releases/download/v1.0.0/InsightAutoPower_Portable_v1.0.0.zip)**
-
-Extract the entire ZIP archive to a folder, keep the application files together, and launch the executable. No traditional installation is required.
+### 📋 ملاحظات الإصدار / Release Notes
+**[🔗 استعراض صفحة الإصدار وملاحظات التحديث الرسمية (Release Notes)](https://github.com/alarifi/InsightAutoPower/releases/tag/v1.0.0)**
 
 If the application requests a .NET runtime, install the **[.NET 10 Desktop Runtime (Windows x64)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)**. The portable package is not claimed to be self-contained.
 
