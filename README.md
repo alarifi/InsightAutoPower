@@ -29,6 +29,8 @@
 
 ---
 
+[Official product page · صفحة البرنامج الرسمية](https://software.insight-ye.com/software/insight-autopower)
+
 ## ⚡ Overview
 
 **Insight AutoPower** is a Windows desktop utility for scheduling power-management actions and managing system awake state. Built natively on **.NET 10.0 (Long Term Support)** and **WPF**, it combines several scheduling modes with a dark interface, circular countdown display, system-tray support, and configurable execution safeguards.
