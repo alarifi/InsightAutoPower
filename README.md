@@ -4,8 +4,8 @@
   <p><strong>Smart Windows Power Automation, Scheduled Shutdown Timer & Keep-Awake Utility</strong></p>
   <p>
     <a href="./README.ar.md">العربية</a> ·
-    <a href="https://software.insight-ye.com/software/insight-autopower">Official Product Page</a> ·
-    <a href="https://github.com/alarifi/InsightAutoPower/releases">GitHub Releases</a>
+    Official Product Page ·
+    GitHub Releases
   </p>
 </div>
 
@@ -35,8 +35,8 @@ Prevents wasted electricity or interrupted long downloads, video renders, and ba
 ## Direct Downloads & Integrity Verification
 | Edition | Download Link | File Size | SHA-256 Checksum |
 |---|---|---|---|
-| **Setup Installer** | [InsightAutoPower_Setup_v1.0.0.exe](https://github.com/alarifi/InsightAutoPower/releases/download/v1.0.0/InsightAutoPower_Setup_v1.0.0.exe) | 4.47 MB (4,685,716 bytes) | `7945587aff62cc81ed20d203f33e6059cb50ecf661be135d0cd51346bfe40391` |
-| **Portable ZIP** | [InsightAutoPower_Portable_v1.0.0.zip](https://github.com/alarifi/InsightAutoPower/releases/download/v1.0.0/InsightAutoPower_Portable_v1.0.0.zip) | 2.06 MB (2,164,086 bytes) | `30bf626dd048a706df4caa793a49b5f87dae79cfa54ca1f36e67dee7d1d07c3a` |
+| **Setup Installer** | InsightAutoPower_Setup_v1.0.0.exe | 4.47 MB (4,685,716 bytes) | `7945587aff62cc81ed20d203f33e6059cb50ecf661be135d0cd51346bfe40391` |
+| **Portable ZIP** | InsightAutoPower_Portable_v1.0.0.zip | 2.06 MB (2,164,086 bytes) | `30bf626dd048a706df4caa793a49b5f87dae79cfa54ca1f36e67dee7d1d07c3a` |
 
 > **Note:** SHA-256 verifies file integrity against corruption or tampering; it is **not** an Authenticode digital signature. Executables are currently unsigned.
 
@@ -70,5 +70,5 @@ No, save your work before scheduling a forced shutdown.
 - **Privacy:** Runs locally with no user activity telemetry.
 
 ## Support & Official Website
-- **Official Website:** [https://software.insight-ye.com/software/insight-autopower](https://software.insight-ye.com/software/insight-autopower)
-- **Issue Tracker:** [GitHub Issues](https://github.com/alarifi/InsightAutoPower/issues)
+- **Official Website:** 
+- **Issue Tracker:** GitHub Issues
